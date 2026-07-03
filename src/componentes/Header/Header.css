@@ -1,0 +1,39 @@
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 1px solid #e2e8f0;
+    background-color: #ffffff;
+  }
+  .search-input {
+    width: 350px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+  }
+  .user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .user-info {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+  }
+  .user-name {
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .user-role {
+    color: #64748b;
+    font-size: 12px;
+  }
+  .user-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #3b82f6; /* Simula la foto de Alex Rivera */
+  }
