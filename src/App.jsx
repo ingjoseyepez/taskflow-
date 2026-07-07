@@ -1,6 +1,7 @@
 import React from 'react';
 import Header from './componentes/Header/Header';
 import MetricCard from "./componentes/MetricCard/MetricCard";
+import CreateTaskForm from './componentes/CreateTaskForm/CreateTaskForm';
 import './index.css'; // Aquí puedes poner los estilos de layout general (flexbox de la app)
 
 export default function App() {
@@ -40,6 +41,11 @@ export default function App() {
           </div>
         </main>
       </div>
+      <div className="app-container">
+    {/* ... lo que tenías ayer ... */}
+    <CreateTaskForm /> 
+  </div>
     </div>
+    
   );
 }
